@@ -1,0 +1,110 @@
+{
+  "project_name": "ClipTeam",
+  "type": "PWA",
+  "description": "Platform PWA untuk penyimpanan, pengelolaan, pelabelan, dan distribusi clip video mentah dengan sistem multi-role dan langganan berbayar.",
+  "core_value": "Mempermudah tim clipping menemukan dan mengelola clip berdasarkan topik dan durasi.",
+  "roles": {
+    "admin": {
+      "permissions": [
+        "full_control",
+        "manage_users",
+        "create_editor_company_accounts"
+      ]
+    },
+    "treasurer": {
+      "permissions": [
+        "manage_subscriptions",
+        "validate_payments",
+        "financial_reports"
+      ]
+    },
+    "raw_clip_creator": {
+      "permissions": [
+        "upload_raw_clips",
+        "add_title",
+        "add_tags",
+        "set_duration_category",
+        "add_transcript"
+      ]
+    },
+    "subscriber_user": {
+      "require_subscription": true,
+      "minimum_plan": "Basic",
+      "permissions": [
+        "search_clips",
+        "download_clips"
+      ]
+    },
+    "editor_company": {
+      "created_by": "admin",
+      "permissions": [
+        "login_direct",
+        "search_and_download_clips"
+      ]
+    }
+  },
+  "main_functions": {
+    "library": "storage_of_raw_clips",
+    "classification": [
+      "topic_tag",
+      "duration_category_10_20_30_40_custom"
+    ],
+    "search": "fast_clip_search_for_clippers",
+    "analytics": "most_used_clips",
+    "multi_role": true,
+    "multi_user": true,
+    "paid_subscription": true,
+    "watermark_policy": {
+      "preview": "watermarked_preview_to_prevent_illegal_use",
+      "download": "no_watermark_after_valid_download"
+    }
+  },
+  "subscription_plans": [
+    "Basic",
+    "Plus",
+    "Pro",
+    "Enterprise"
+  ],
+  "subscription_differences": {
+    "not_based_on_watermark": true,
+    "differences": [
+      "download_limits",
+      "access_to_premium_collection",
+      "team_member_limits",
+      "priority_support"
+    ],
+    "status": "still_in_development"
+  },
+  "benefits": [
+    "structured_content_material",
+    "no_more_scattered_files",
+    "faster_clip_finding",
+    "clear_task_distribution",
+    "ideal_for_content_teams"
+  ],
+  "target_users": [
+    "clipping_agency",
+    "content_house",
+    "tiktok_team",
+    "short_form_youtube_team"
+  ],
+  "landing_page_contents": [
+    "what_is_ClipTeam",
+    "system_features",
+    "benefits",
+    "pricing_plans",
+    "tutorials",
+    "company_blog",
+    "register_login_buttons"
+  ],
+  "technical_points": [
+    "RBAC",
+    "paid_subscription_management",
+    "active_expired_status",
+    "activity_logs",
+    "cloud_storage_for_large_files",
+    "secure_download_links",
+    "PWA_offline_metadata_support"
+  ],
+  "status": "under_development"
+}
